@@ -1,3 +1,4 @@
+![Eceborg Eurobot 2019](https://cdn.hackaday.io/images/404181537996955590.png)
 Welcome to the Eceborg Eurobot 2019 wiki!
 
 # Hello World!
