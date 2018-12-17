@@ -1,5 +1,6 @@
 # Software installation for setting the cross compilation and the Linux environment.
-
+# Problematic
+A cross compiler is a compiler capable of creating executable code for a platform other than the one on which the compiler is running. It is necessary to compile code for multiple platforms from one development host. Direct compilation on the target platform might be infeasible, for example on a microcontroller of an embedded system(the STM32 in our case), because those systems contain no operating system.
 ## After installing Linux:
 1.   `sudo apt-get update`
 2. `sudo apt install git`
