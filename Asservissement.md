@@ -1,4 +1,4 @@
-# Enslavement
+# Asservissement
 ## Problematic
 Many factors can disturb(uneven surfaces, usury of the wheels...) the final position and angle where we want the robot to be. That's why we need some kind of "feedback" from the actual position of the robot. Which means that we tell it to move to coordinate XYZ, and then we measure the actual position (using encoders) to determine what adjustments we need to make.
 
