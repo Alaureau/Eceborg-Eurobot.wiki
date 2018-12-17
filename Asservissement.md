@@ -1,7 +1,7 @@
 # Asservissement
 ## Materials
 For the base of the robot we used a 2 wheels located is the middle of the robot and two external encoder.
-![Représentation de la base roulante](https://www.google.com/search?hl=fr&tbm=isch&source=hp&biw=1853&bih=951&ei=MHgXXLXdJY-ckwXEkYvgDg&q=odom%C3%A9trie+base+roulante&oq=odom%C3%A9trie+base+roulante&gs_l=img.3...6750.10319..10493...0.0..0.82.1039.23......0....1..gws-wiz-img.....0..0j0i5i30j0i24j0i10i24.q__Het94u7I#imgrc=2tqj8t80BCCjPM:)
+![Représentation de la base roulante](http://cubot.fr/wp-content/uploads/2018/05/Asserv_chap1_img04.jpg)
 We used the QEI library located is the files QEI.cpp and QEI.h.
 ##  The position control is really important and should be a priority.
 The code used to calculate the position is located inside "motionCtrl" and especially in the method "update_Pos()". The code is fairly short and is well explained [here](http://cubot.fr/ateliers/asservissement/chap-2/) 
