@@ -7,7 +7,7 @@ For the base of the robot we used a 2 wheels located is the middle of the robot 
 
 ![Représentation de la base roulante](http://cubot.fr/wp-content/uploads/2018/05/Asserv_chap1_img04.jpg)
 
-The Quadrature Encoder Interface (QEI) module provides the interface to incremental encoders for obtaining  mechanical  position  data. We used the QEI library located is the files QEI.cpp and QEI.h.
+The Quadrature Encoder Interface (QEI) module provides the interface to incremental encoders for obtaining  mechanical  position  data. We used the QEI library located is the files QEI.cpp and QEI.h. These files are taken from [here](https://os.mbed.com/users/aberk/code/QEI/), in open source.
 ##  The position control is really important and should be a priority.
 The code used to calculate the position is located inside "motionCtrl" and especially in the method "update_Pos()". The code is fairly short and is well explained [here](http://cubot.fr/ateliers/asservissement/chap-2/) 
 ## After implementing the position we will need to adjust the value given to the motors
