@@ -13,4 +13,8 @@ and then you need to go inside the mbed-cli folder that you just cloned and run 
 unzip it 
 6. Go into the working folder that you created and the link the GCC_ARM embedded toolchain
 `mbed config -G "/home/remy/gcc-arm-none-eabi-7-2018-q2-update-linux/gcc-arm-none-eabi-7-2018-q2-update/bin"`
-7. To compile your cpp code you use `mbed compile -m auto -t GCC_ARM` [more info here](https://docs.mbed.com/docs/mbed-os-handbook/en/5.1/dev_tools/cli/) the board has to be connected to your computer 
+7. To compile your cpp code you use `mbed compile -m auto -t GCC_ARM` [more info here](https://docs.mbed.com/docs/mbed-os-handbook/en/5.1/dev_tools/cli/) the board has to be connected to your computer
+
+## Check if it is correctly installed
+Now, to check if it is correctly installed : plug in your STM32 and type `mbed detect` on a terminal.
+If the microcontroller is detected then it's fine !
