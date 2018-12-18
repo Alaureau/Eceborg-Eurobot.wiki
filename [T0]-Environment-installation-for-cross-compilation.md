@@ -18,3 +18,7 @@ unzip it
 ## Check if it is correctly installed
 Now, to check if it is correctly installed : plug in your STM32 and type `mbed detect` on a terminal.
 If the microcontroller is detected then it's fine !
+
+## Flash.sh
+You can find a file named _flash.sh_ and it is simply a bash script file that is compiling the source code with this line of code:`mbed compile -m auto -t GCC_ARM`. Here, the target is in **auto** and the toolchain is GCC_ARM. You can find more informations about the commands and options with `mbed --help`. 
+Then the .bin file is flashed in the STM32.
