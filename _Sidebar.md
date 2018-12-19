@@ -14,3 +14,5 @@
    * [T2](https://github.com/Alaureau/Eceborg-Eurobot/wiki/%5BT2%5D-Succion-cup)
    * [T4](https://github.com/Alaureau/Eceborg-Eurobot/wiki/%5BT4%5D-Asservissement)
  * [Articles]
+ * [Miscellaneous]
+   * [How to add an article or a tutorial]
