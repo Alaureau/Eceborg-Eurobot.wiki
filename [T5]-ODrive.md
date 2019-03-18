@@ -7,8 +7,7 @@ We used the ODrive Version 3.5 48V. You can visit the [official website](https:/
 
 ![ODrive](https://static1.squarespace.com/static/58aff26de4fcb53b5efd2f02/t/5c2c558bcd836676a1bfbcb3/1546546041643/?format=1500w)
 
-The Quadrature Encoder Interface (QEI) module provides the interface to incremental encoders for obtaining  mechanical  position  data. We used the QEI library located is the files QEI.cpp and QEI.h. These files are taken from [here](https://os.mbed.com/users/aberk/code/QEI/), in open source.
-##  The position control is really important and should be a priority.
+## Install ODrivetool
 The code used to calculate the position is located inside "motionCtrl" and especially in the method "update_Pos()". The code is fairly short and is well explained [here](http://cubot.fr/ateliers/asservissement/chap-2/) 
 ## After implementing the position we will need to adjust the value given to the motors
 1. First we need to calculate the distance between the current location and the location we want to go.Then we need to calculate the angle between the wheel axis and the line between our current position and the intended position as shown in the schema below.
