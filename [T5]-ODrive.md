@@ -15,4 +15,7 @@ The problem we encountered is that we had several python version installed. You 
 ## CAN module
 We chose to use CAN to communicate with the ODrive. The stm32 will send orders to the ODrive to controll the motors.
 ### Flash the firmware that implemented CAN module
+As ODrive is in opensource, most of the features are developed by the community. We used a firmware that implemented a simple CAN protocol. You can find the project [here](https://github.com/Wetmelon/ODrive/blob/feature/CAN/docs/can-protocol.md) 
+
 ### Communication between ODrive and stm32 with CAN
+Explain code once it works
