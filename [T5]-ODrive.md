@@ -7,8 +7,8 @@ We used the ODrive Version 3.5 48V. You can visit the [official website](https:/
 
 ![ODrive](https://static1.squarespace.com/static/58aff26de4fcb53b5efd2f02/t/5c2c558bcd836676a1bfbcb3/1546546041643/?format=1500w)
 
-## Install ODrivetool
-
+## Install ODrive Tool
+The ODrive Tool is the accompanying PC program for the ODrive. It’s main purpose is to provide an interactive shell to control the device manually, as well as some supporting functions like firmware update.
 ## CAN module
 ### Flash the firmware that implemented CAN module
 ### Communication between ODrive and stm32 with CAN
