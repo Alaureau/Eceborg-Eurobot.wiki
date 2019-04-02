@@ -12,8 +12,8 @@
    * [Setting the environment.](https://github.com/Alaureau/Eceborg-Eurobot/wiki/%5BT0%5D-Environment-installation-for-cross-compilation)
    * [3D Modeling](https://github.com/Alaureau/Eceborg-Eurobot/wiki/%5BT1%5D-3D-modelling)
    * [Succion cup](https://github.com/Alaureau/Eceborg-Eurobot/wiki/%5BT2%5D-Succion-cup)
-   * [T4](https://github.com/Alaureau/Eceborg-Eurobot/wiki/%5BT4%5D-Asservissement)
-   * [T5](https://github.com/Alaureau/Eceborg-Eurobot/wiki/%5BT5%5D-ODrive)
+   * [Asservissement](https://github.com/Alaureau/Eceborg-Eurobot/wiki/%5BT4%5D-Asservissement)
+   * [ODrive](https://github.com/Alaureau/Eceborg-Eurobot/wiki/%5BT5%5D-ODrive)
  * [Articles]
  * [Miscellaneous]
    * [How to add an article or a tutorial]
